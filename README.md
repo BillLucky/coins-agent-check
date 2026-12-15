@@ -1,10 +1,14 @@
 # Coins Agent Check
 
+**Service suspended — 15 December 2026.** The website, free tools, paid APIs and background jobs are offline. Do not send payments or attempt purchases. This repository preserves historical integration documentation; a future relaunch will require a new availability announcement.
+
+## Historical integration reference
+
 **Paid alpha — 22 October 2026:** Three report services accept per-report x402 payments when live dependencies are ready; two deterministic tools remain free. Check `/healthz` and `/api/v1/services` before buying. Reports are saved before settlement and identical paid requests retrieve their original report without a second charge.
 
 Read-only payment and token evidence for AI agents. Public alpha. Paid reports are offered only to actual customers outside mainland China, where lawful and subject to applicable sanctions. Public pages, discovery and the two deterministic free tools remain accessible.
 
-**Live gateway: https://coins.zhidun.ai/**
+**Former gateway: https://coins.zhidun.ai/**
 
 **For merchants and wallet agents investigating Base USDC receipts:** [run a free public-chain example](https://coins.zhidun.ai/?ref=github#receipt-demo) before integrating. It reads one fixed historical transaction, accepts no caller input and makes no payment. Then use the [merchant/AgentCash workflow](examples/agentcash.md) for your own authorized input at 0.02 USDC per report. Receipt evidence is separate from invoice uniqueness and fulfillment.
 
