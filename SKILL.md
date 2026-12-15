@@ -1,9 +1,13 @@
 ---
 name: coins-agent-check
-description: Read-only BSC receipts, Base USDC receipt evidence and ERC-20 allowance snapshots. Free exact-decimal cost math and canonical ERC-20 calldata interpretation. Paid reports use x402 v2 Base USDC; no asset execution or safety certification.
+description: SUSPENDED since 2026-12-15. Historical reference only; no live service or purchases. Read-only BSC receipts, Base USDC receipt evidence and ERC-20 allowance snapshots. Free exact-decimal cost math and canonical ERC-20 calldata interpretation. Paid reports use x402 v2 Base USDC; no asset execution or safety certification.
 ---
 
 # Coins Agent Check
+
+**Service suspended — 15 December 2026.** The website, free tools, paid APIs and background jobs are offline. Do not send payments or attempt purchases. This repository preserves historical integration documentation; a future relaunch will require a new availability announcement.
+
+## Historical integration reference
 
 Paid alpha: the three report services use per-report x402 payments when live dependencies are ready. Two deterministic tools remain free. Check /healthz and /api/v1/services before purchasing; a previously settled report is retrieved with its original request and private Idempotency-Key without a second payment.
 
