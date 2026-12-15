@@ -1,5 +1,9 @@
 # Five service examples
 
+**Service suspended — 15 December 2026.** The website, free tools, paid APIs and background jobs are offline. Do not send payments or attempt purchases. This repository preserves historical integration documentation; a future relaunch will require a new availability announcement.
+
+## Historical integration reference
+
 Python 3.11+ and curl. The Python client uses only the standard library. Download these files together or clone [the public integration repository](https://github.com/BillLucky/coins-agent-check). The live origin is `https://coins.zhidun.ai`.
 
 The first commands are free. Paid preparation only inspects terms and creates local files; it does not sign or pay. `submit` is a dry run unless you add `--send`. No private key, seed phrase, exchange key or wallet session is needed by this example client.
