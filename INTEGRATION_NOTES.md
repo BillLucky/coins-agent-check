@@ -1,5 +1,9 @@
 # Receipt and retry integration notes
 
+**Online service temporarily unavailable — 15 December 2026.** The hosted website, APIs and demo are offline. Code, demo examples and documentation are retained for reference and a possible future relaunch. Do not send payments or attempt purchases.
+
+## Historical integration reference
+
 Three mistakes can make an agent's receipt bookkeeping look correct while attributing the wrong payer, overstating finality or charging twice.
 
 ## Separate token payer from relayer

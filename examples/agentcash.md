@@ -1,5 +1,9 @@
 # Receipt evidence for an existing AgentCash workflow
 
+**Online service temporarily unavailable — 15 December 2026.** The hosted website, APIs and demo are offline. Code, demo examples and documentation are retained for reference and a possible future relaunch. Do not send payments or attempt purchases.
+
+## Historical integration reference
+
 Use this when a merchant, wallet agent or support tool already has a Base USDC transaction to investigate. This is read-only receipt evidence, not invoice reservation, fraud certification or proof of fulfillment.
 
 ## Inspect the result without a wallet or payment

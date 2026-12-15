@@ -1,9 +1,18 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>API examples — Coins Agent Check</title><link rel="stylesheet" href="/style.css"></head>
-<body><main class="wrap document"><a href="/">← Coins Agent Check</a><h1>Try all five services.</h1>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Historical examples — Coins Agent Check (offline)</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<main class="wrap document">
+  <a href="/">← Coins Agent Check</a>
+  <h1>Historical examples for all five services.</h1>
+  <section aria-label="Service status" role="note">
+    <p><strong>Online service temporarily unavailable — 15 December 2026.</strong></p>
+    <p>The hosted website, APIs and demo are offline. Code and demo examples are
+      retained for reference and a possible future relaunch. The commands below
+      are historical examples; do not send payments or attempt purchases.</p>
+  </section>
 <p>Runnable Python 3.11+ and curl examples. Two free tools; three reports at 0.02 USDC on Base each. The example client never signs and never submits a payment unless explicitly run with <code>--send</code>.</p>
-<p><a href="/examples/README.md">Read the complete walkthrough →</a> · <a href="https://github.com/BillLucky/coins-agent-check/tree/main/examples">Download from GitHub ↗</a> · <a href="/openapi.json">Live OpenAPI ↗</a></p>
-<h2>Try the receipt report without funds</h2><p><a href="/#receipt-demo">Run the live public-chain example →</a> or <a href="/demo/usdc-receipt.json">read its JSON directly</a>. This is one fixed historical public Base USDC transfer, cached for up to five minutes. It is not your payment and is not a funded checkout test.</p><pre>python3 examples/client.py demo
+<p><a href="/examples/README.md">Read the complete walkthrough →</a> · <a href="https://github.com/BillLucky/coins-agent-check/tree/main/examples">Download from GitHub ↗</a> · <a href="/openapi.json">Historical OpenAPI ↗</a></p>
+<h2>Historical receipt demo (offline)</h2><p><a href="/#receipt-demo">Hosted demo (currently offline) →</a> or <a href="/demo/usdc-receipt.json">read its JSON directly</a>. This is one fixed historical public Base USDC transfer, cached for up to five minutes. It is not your payment and is not a funded checkout test.</p><pre>python3 examples/client.py demo
 curl --fail-with-body https://coins.zhidun.ai/demo/usdc-receipt.json</pre>
 <h2>Discover and inspect without funds</h2><pre>python3 examples/client.py catalog
 python3 examples/client.py cost
