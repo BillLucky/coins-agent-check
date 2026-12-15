@@ -8,10 +8,12 @@
       "url": "https://coins.zhidun.ai",
       "email": "support@zhidun.ai"
     },
-    "description": "Read-only blockchain evidence and deterministic tools. Check /healthz and /api/v1/services before purchasing; never pay while newPurchasesEnabled is false. Base L2 confirmations are not Ethereum finality. Calldata interpretation is not simulation or a safety audit.",
+    "description": "Service suspended on 2026-12-15. All endpoints are offline. Do not send payments or attempt purchases. The remaining schema is retained as historical integration reference. Read-only blockchain evidence and deterministic tools. Check /healthz and /api/v1/services before purchasing; never pay while newPurchasesEnabled is false. Base L2 confirmations are not Ethereum finality. Calldata interpretation is not simulation or a safety audit.",
     "x-availability": {
-      "newPurchasesEnabled": true,
-      "paymentsReady": true
+      "newPurchasesEnabled": false,
+      "paymentsReady": false,
+      "status": "suspended",
+      "since": "2026-12-15"
     },
     "x-examples": "https://coins.zhidun.ai/examples.html",
     "x-free-receipt-example": "https://coins.zhidun.ai/demo/usdc-receipt.json",
